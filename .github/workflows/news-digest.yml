@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "news-digest-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/index.html
+          git add docs/index.html state/sap_seen.json
           git diff --cached --quiet && exit 0
-          git commit -m "Update news digest page"
+          git commit -m "Update news digest page and sent-SAP-article state"
           git push
